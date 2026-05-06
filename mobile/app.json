@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Moneo AI",
+    "slug": "moneo-ai",
+    "scheme": "moneo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ai.moneo.app"
+    },
+    "android": {
+      "package": "ai.moneo.app",
+      "permissions": ["android.permission.READ_SMS", "android.permission.POST_NOTIFICATIONS"]
+    },
+    "plugins": ["expo-apple-authentication", "expo-notifications"]
+  }
+}

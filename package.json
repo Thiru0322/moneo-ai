@@ -1,0 +1,16 @@
+{
+  "name": "moneo-ai",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "mobile",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:mobile": "npm --workspace mobile run start",
+    "typecheck": "npm --workspace backend run typecheck && npm --workspace mobile run typecheck",
+    "lint": "npm --workspace backend run lint && npm --workspace mobile run lint"
+  }
+}
